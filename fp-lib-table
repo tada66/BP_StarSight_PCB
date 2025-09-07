@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Drawings")(type "KiCad")(uri "${KIPRJMOD}/Drawings.pretty")(options "")(descr ""))
+)
